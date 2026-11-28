@@ -1,0 +1,5 @@
+soaproject\service\AuthServiceTest.class
+soaproject\controller\AuthControllerTest.class
+soaproject\service\JwtServiceTest.class
+soaproject\service\UserServiceTest.class
+soaproject\controller\UserControllerTest.class

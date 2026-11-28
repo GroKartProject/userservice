@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: soaproject.service.AuthServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.085 s -- in soaproject.service.AuthServiceTest
